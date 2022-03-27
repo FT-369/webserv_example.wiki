@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/FT-369/webserv/wiki/Team_369-:-Webserv"> 🏡 Home</h1>
 <h1> 💫 Subject </h1>
     <ul>
-        <li><a href="">명세 정리</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Subject">명세 정리</li>
         <li><a href="">개발 일정</li>
         <li><a href="">change log</li>
     </ul>
@@ -19,7 +19,7 @@
             Scrum 회의록
         </summary>
         <ul>
-            <li><a href="">220328 스크럼</li>
+            <li><a href="https://github.com/FT-369/webserv/wiki/220328-%EC%8A%A4%ED%81%AC%EB%9F%BC">220328 스크럼</li>
         </ul>
     </details>
     <details>
@@ -32,8 +32,8 @@
     </ul>
 <h1> 📑 Template </h1>
     <ul>
-        <li><a href="">Issue Template</li>
-        <li><a href="">Study Doc Template</li>
-        <li><a href="">Scrum 회의록 Template</li>
-        <li><a href="">Scrum 회고록 Template</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Template-:-Issue">Issue Template</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Template-:-Study">Study Doc Template</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Template-:-Scrum%ED%9A%8C%EC%9D%98%EB%A1%9D">Scrum 회의록 Template</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Template-:-%ED%9A%8C%EA%B3%A0%EB%A1%9D">Scrum 회고록 Template</li>
     </ul>
