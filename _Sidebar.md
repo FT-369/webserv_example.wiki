@@ -7,11 +7,11 @@
     </ul>
 <h1> 📚 Study docs </h1>
     <ul>
-        <li><a href="">Cpp</li>
-        <li><a href="">Socket Programming</li>
-        <li><a href="">HTTP</li>
-        <li><a href="">Network</li>
-        <li><a href="">NginX</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-main">Cpp</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Study-:-socket-:-main">Socket Programming</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Study-:-HTTP-:-main">HTTP</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Study-:-Network-:-main">Network</li>
+        <li><a href="https://github.com/FT-369/webserv/wiki/Study-:-Nginx-:-main">NginX</li>
     </ul>
 <h1> 🎏 Agile Process </h1>
     <details>
