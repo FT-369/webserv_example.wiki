@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/FT-369/webserv/wiki/Team_369-:-Webserv"> 🏡 Home</h1>
+<h1><a href="https://github.com/FT-369/webserv/wiki"> 🏡 Home</h1>
 <h1> 💫 Subject </h1>
     <ul>
         <li><a href="https://github.com/FT-369/webserv/wiki/Subject">명세 정리</li>
