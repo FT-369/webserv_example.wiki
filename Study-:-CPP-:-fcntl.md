@@ -3,7 +3,7 @@
 
 |항목|내용|
 |------|---|
-|일자|2022.03.28|
+|일자|2022.03.29|
 |작성자|jwoo|
 |제목|webserv 허용함수 - `fcntl`|
 |한줄요약|파일 제어 함수|
@@ -44,17 +44,17 @@ int	fcntl(int fildes, int cmd, ... /* arg */);
 
 fcntl() provides for control over descriptors. The argument `fildes` is a descriptor to be operated on by `cmd` as follows:
 
-fcntl() can take an `optional third argument`. Whether or not this argument is required is determined by `cmd`. In most cases, the required type is int, or void is specified if the argument is not required.
-
 fcntl()은 열린 파일 디스크립터 fd에서 아래 설명하는 동작들 중 하나를 수행하며, cmd에 따라 동작이 정해진다.
-
-fcntl()은 선택적인 세 번째 인자를 받을 수 있다. 그 인자가 필요한지 여부는 cmd에 따라 정해진다. 대부분의 경우 필요한 타입이 int이며, 인자가 필요치 않으면 void라고 되어 있다.
 
 |cmd|arg type|description|
 |--|--|--|
 |...|..|......|
 |F_SETFL|int|Set descriptor status flags to `arg`. File access mode and filecreation flags in arg are ignored. On Linux, this command can change only the O_APPEND, O_ASYNC, O_DIRECT, O_NOATIME, and O_NONBLOCK flags. It is not possible to change the O_DSYNC and O_SYNC flags.<br><br>파일 상태 플래그들을 arg에 지정된 값으로 설정한다. arg에서 파일 접근 모드와 파일 생성 플래그들은 무시한다. 리눅스에서 이 명령은 O_APPEND, O_ASYNC, O_DIRECT, O_NOATIME, O_NONBLOCK 플래그만 바꿀 수 있다. O_DSYNC와 O_SYNC 플래그는 바꾸는 게 불가능하다.|
 |...|..|......|
+
+> fcntl() can take an `optional third argument`. Whether or not this argument is required is determined by `cmd`. In most cases, the required type is int, or void is specified if the argument is not required.<br><br>fcntl()은 선택적인 세 번째 인자를 받을 수 있다. 그 인자가 필요한지 여부는 cmd에 따라 정해진다. 대부분의 경우 필요한 타입이 int이며, 인자가 필요치 않으면 void라고 되어 있다.
+
+<br>
 
 The `flags` for the `F_GETFL` and `F_SETFL` `commands` are as follows:
 
@@ -156,4 +156,4 @@ The fcntl() function call appeared in 4.2BSD.
 <br>
 
 ***
-// uploaded 220328
+// uploaded 220329
