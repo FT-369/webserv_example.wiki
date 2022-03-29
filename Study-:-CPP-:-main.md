@@ -14,3 +14,5 @@
 ◦ [제목] | [작성자]
 
 ◦ [webserv 허용함수 - htons, htonl, ntohs, ntohl | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-htons,-htonl,-ntohs,-ntohl)
+
+◦ [webserv 허용함수 - fcntl | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-fcntl)
