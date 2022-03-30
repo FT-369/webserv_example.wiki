@@ -29,6 +29,9 @@ int select(int nfds, ft_set *restrict readfds, fd_set *restrict writefds,
 - errorfds 인자: 예외 상황인지 검사할 `fd_set` 값
 - timeout 인자 : null 이면 변화가 있을 때까지 계속 대기(블럭킹), 아니면 일정 시간 대기후 시간 초과 리턴됨.
 
+`select` 함수에서 대기라는 의미가 한 `fd`에서만 계속 대기하는 것이 아니다.
+`fd_set`에서 변화가 발생한 `fd`를 찾을 때까지 `fd_set` 배열을 계속 순회하는 것을 의미한다.
+
 - **fd_set 구조체**
     - `fd`(소켓)를 그룹 짓게 하기 위해서 사용된다.
     - 비트 단위 배열이다.
@@ -73,10 +76,6 @@ int select(int nfds, ft_set *restrict readfds, fd_set *restrict writefds,
     `fd_set`으로 선언된 변수에 특정 `fd` 값이 설정되어 있는지 확인할 때 사용한다.
     설정이 되어 있다면 **0이 아닌 값**을, 없다면 **0**을 반환한다.
 
-
-    `select` 함수에서 대기라는 의미가 한 `fd`에서만 계속 대기하는 것이 아니다.
-
-    `fd_set`에서 변화가 발생한 `fd`를 찾을 때까지 `fd_set` 배열을 계속 순회하는 것을 의미한다.
 
     **man page**
 
