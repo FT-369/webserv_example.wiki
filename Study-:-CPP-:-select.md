@@ -73,12 +73,9 @@ int select(int nfds, ft_set *restrict readfds, fd_set *restrict writefds,
     `fd_set`으로 선언된 변수에 특정 `fd` 값이 설정되어 있는지 확인할 때 사용한다.
     설정이 되어 있다면 **0이 아닌 값**을, 없다면 **0**을 반환한다.
 
-    
-     `stdout` 을 `fd` 배열에 넣어주고 두개의 파일을 `open` 하여 `fd` 배열에 추가하고 `select` 함수에 인자로 줘서 실행시키고 (timeout은 NULL) `stdout` 으로 출력을 주지 않을 경우 과연 `stdout` 에서 계속 대기할 것인지 아니면 다음 `fd`로 넘어가 검사할 것인지 궁금하여 테스트 해보았다. 
-    
-    결과는 다음 `fd`로 넘어가는 것을 확인
-    
-    아무래도 모든 `fd`를 계속 순회하면서 변화 발생한 `fd`를 검사하는 거 같다.
+
+    `select` 함수에서 대기라는 의미가 한 `fd`에서만 계속 대기하는 것이 아니다.
+    `fd_set`에서 변화가 발생한 `fd`를 찾을 때까지 `fd_set` 배열을 계속 순회하는 것을 의미한다.
 
     **man page**
 
