@@ -6,7 +6,7 @@
 |일자|2022.03.31|
 |작성자|jwoo|
 |제목|webserv 허용함수 - `inet_addr`|
-|한줄요약|IP 주소를 network byte order를 따르는 네트워크 주소로 변경합니다|
+|한줄요약|IP 주소를 network byte order를 따르는 네트워크 주소로 변경하는 함수|
 
 ***
 
