@@ -18,3 +18,7 @@
 ◦ [webserv 허용함수 - fcntl | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-fcntl)
 
 ◦ [webserv 허용함수 - inet_addr | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-inet_addr)
+
+◦ [webserv 허용함수 - select | sma](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-select)
+
+◦ [webserv 허용함수 - select | sma](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-poll)
