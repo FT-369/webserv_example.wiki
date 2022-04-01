@@ -14,6 +14,9 @@
 파일에 변화가 있다면 그대로 **1**로 두고, 없다면 **0**으로 **set**
 
 ```cpp
+
+#include <sys/select.h>
+
 int select(int nfds, ft_set *restrict readfds, fd_set *restrict writefds, 
 							fd_set *restrict errorfds, struct timeval *restrict timeout);
 
