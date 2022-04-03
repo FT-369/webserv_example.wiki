@@ -17,6 +17,8 @@
 
 ◦ [webserv 허용함수 - select | sma](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-select)
 
+◦ [webserv 허용함수 - socket, bind, listen, accept | jekim](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-socket,-bind,-listen,-accept)
+
 ◦ [webserv 허용함수 - send, recv | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-send,-recv)
 
 ◦ [webserv 허용함수 - inet_addr | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-inet_addr)
