@@ -22,7 +22,7 @@
 
 **NAME**
 
-htonl, htons, htonll, ntohl, ntohs, ntohll – convert values between host and network byte order
+convert values between host and network byte order
 
 <br>
 
@@ -49,9 +49,7 @@ uint16_t	ntohs(uint16_t netshort);
 
 **DESCRIPTION**
 
-These routines convert 16 bit, 32 bit, and 64 bit quantities between network byte order and host byte order. (Network byte order is big endian, or most significant byte first.) On machines which have a byte order which is the same as the network order, routines are defined as null macros.
-
-These routines are most often used in conjunction with Internet addresses and ports as returned by gethostbyname(3) and getservent(3).
+이 함수들은 네트워크 바이트 순서와 호스트 바이트 순서를 변환합니다. 각각 16비트, 32비트 및 64비트가 변환 가능합니다. (네트워크 바이트 순서는 빅 엔디안 또는 최상위 바이트 우선) 
 
 <br>
 
@@ -61,23 +59,9 @@ gethostbyname(3), getservent(3)
 
 <br>
 
-**STANDARDS**
-
-The byteorder functions except htonll and ntohll are expected to conform with IEEE Std POSIX.1-200x (“POSIX.1”)
-
-<br>
-
-**HISTORY**
-
-The functions htonl, htons, ntohl, ntohs appeared in 4.2BSD.
-
-The functions htonll and ntohll first appeared in OS X 10.10 (Yosemite).
-
-<br>
-
 **BUGS**
 
-On the VAX bytes are handled backwards from most everyone else in the world. This is not expected to be fixed in the near future.
+VAX(Virtual Address Extension)에서 바이트는 전 세계 대부분의 사람들로부터 거꾸로 처리됩니다.
 
 <br><br>
 

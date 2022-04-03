@@ -26,7 +26,7 @@
 
 **NAME**
 
-fcntl – file control
+file control
 
 <br>
 
@@ -42,45 +42,39 @@ int	fcntl(int fildes, int cmd, ... /* arg */);
 
 **DESCRIPTION**
 
-fcntl() provides for control over descriptors. The argument `fildes` is a descriptor to be operated on by `cmd` as follows:
-
-fcntl()은 열린 파일 디스크립터 fd에서 아래 설명하는 동작들 중 하나를 수행하며, cmd에 따라 동작이 정해진다.
+fcntl()은 열린 파일 디스크립터 fd, `fildes` 에서 아래 설명하는 동작들 중 하나를 수행하며, `cmd`에 따라 동작이 정해진다:
 
 |cmd|arg type|description|
 |--|--|--|
 |...|..|......|
-|F_SETFL|int|Set descriptor status flags to `arg`. File access mode and filecreation flags in arg are ignored. On Linux, this command can change only the O_APPEND, O_ASYNC, O_DIRECT, O_NOATIME, and O_NONBLOCK flags. It is not possible to change the O_DSYNC and O_SYNC flags.<br><br>파일 상태 플래그들을 arg에 지정된 값으로 설정한다. arg에서 파일 접근 모드와 파일 생성 플래그들은 무시한다. 리눅스에서 이 명령은 O_APPEND, O_ASYNC, O_DIRECT, O_NOATIME, O_NONBLOCK 플래그만 바꿀 수 있다. O_DSYNC와 O_SYNC 플래그는 바꾸는 게 불가능하다.|
+|F_SETFL|int|파일 상태 플래그들을 arg에 지정된 값으로 설정한다. arg에서 파일 접근 모드와 파일 생성 플래그들은 무시한다. 리눅스에서 이 명령은 O_APPEND, O_ASYNC, O_DIRECT, O_NOATIME, O_NONBLOCK 플래그만 바꿀 수 있다. O_DSYNC와 O_SYNC 플래그는 바꾸는 게 불가능하다.|
 |...|..|......|
 
-> fcntl() can take an `optional third argument`. Whether or not this argument is required is determined by `cmd`. In most cases, the required type is int, or void is specified if the argument is not required.<br><br>fcntl()은 선택적인 세 번째 인자를 받을 수 있다. 그 인자가 필요한지 여부는 cmd에 따라 정해진다. 대부분의 경우 필요한 타입이 int이며, 인자가 필요치 않으면 void라고 되어 있다.
+> fcntl()은 선택적인 세 번째 인자를 받을 수 있다. 그 인자가 필요한지 여부는 cmd에 따라 정해진다. 대부분의 경우 필요한 타입이 int이며, 인자가 필요치 않으면 void라고 되어 있다.
 
 <br>
 
-The `flags` for the `F_GETFL` and `F_SETFL` `commands` are as follows:
+`cmd` F_GETFL과 F_SETFL에서 사용할 수 있는 `flags`는 다음과 같다:
 
 |flag|description|
 |--|--|
-|O_NONBLOCK|Non-blocking I/O; if no data is available to a `read(2)` call, or if a `write(2)` operation would block, the read or write call returns -1 with the error EAGAIN.<br>`read(2)` 에 사용할 수 있는 데이터가 없거나 `write(2)` 연산 작업이 차단되면 읽기 또는 쓰기 호출은 EAGAIN 오류와 함께 -1을 반환합니다.|
-|O_APPEND|Force each write to append at the end of file; corresponds to the O_APPEND flag of open(2).<br>파일 끝에 쓰기를 합니다. open(2)의 O_APPEND 플래그에 해당합니다.|
-O_ASYNC|Enable the SIGIO signal to be sent to the process group when I/O is possible, e.g., upon availability of data to be read.<br>I/O가 가능한 경우(예: 읽을 데이터가 있는 경우) SIGIO 신호가 프로세스 그룹으로 전송되도록 합니다.|
+|O_NONBLOCK|Non-blocking I/O; `read(2)` 에 사용할 수 있는 데이터가 없거나 `write(2)` 연산 작업이 차단되면 읽기 또는 쓰기 호출은 EAGAIN 오류와 함께 -1을 반환합니다.|
+|O_APPEND|파일 끝에 쓰기를 합니다. open(2)의 O_APPEND 플래그에 해당합니다.|
+O_ASYNC|I/O가 가능한 경우(예: 읽을 데이터가 있는 경우) SIGIO 신호가 프로세스 그룹으로 전송되도록 합니다.|
 
 <br>
 
 **RETURN VALUES**
 
-Upon successful completion, the value returned depends on cmd as follows:
-
-성공적으로 완료되면, 반환값은 cmd에 의해 결정된다.
+성공적으로 완료되면, 반환값은 cmd에 의해 결정된다:
 
 |cmd|return value|
 |--|--|
-|F_DUPFD|A new file descriptor. 새 파일 디스크립터.|
-|F_GETFD|Value of file descriptor flags. (only the low-order bit is defined). 파일 디스크립터 플래그 값.|
-|F_GETFL|Value of file status flags. 파일 상태 플래그 값.|
-|F_GETOWN|Value of file descriptor owner. 파일 디스크립터 소유자 값.|
-|other|Value other than -1. -1이 아닌 값.|
-
-Otherwise, a value of -1 is returned and errno is set to indicate the error.
+|F_DUPFD|새 파일 디스크립터.|
+|F_GETFD|파일 디스크립터 플래그 값.|
+|F_GETFL|파일 상태 플래그 값.|
+|F_GETOWN|파일 디스크립터 소유자 값.|
+|other|-1이 아닌 값.|
 
 오류 시 -1을 반환하며 오류를 나타내도록 errno를 설정한다.
 
@@ -93,9 +87,9 @@ The fcntl() system call will fail if:
 |error|description|
 |--|--|
 |...|......|
-|EACCES or EAGAIN|Operation is prohibited by locks held by other processes.<br>다른 프로세스가 잡은 락 때문에 동작을 수행할 수 없다.|
-|EAGAIN|The operation is prohibited because the file has been memory-mapped by another process.<br>파일을 다른 프로세스가 메모리 매핑했기 때문에 동작을 수행할 수 없다.|
-|EBADF|Fildes is not a valid open file descriptor.<br>Fildes가 열린 파일 디스크립터가 아니다.|
+|EACCES or EAGAIN|다른 프로세스가 잡은 락 때문에 동작을 수행할 수 없다.|
+|EAGAIN|파일을 다른 프로세스가 메모리 매핑했기 때문에 동작을 수행할 수 없다.|
+|EBADF|Fildes가 열린 파일 디스크립터가 아니다.|
 |...|......|
 
 <br>
@@ -106,18 +100,12 @@ close(2), execve(2), flock(2), getdtablesize(2), open(2), pipe(2), setsockopt(2)
 
 <br>
 
-**HISTORY**
-
-The fcntl() function call appeared in 4.2BSD.
-
-<br>
-
 **BUGS**
 
 |flag|description|
 |--|--|
 |...|......|
-|F_SETFL|It is not possible to use F_SETFL to change the state of the O_DSYNC and O_SYNC flags.  Attempts to change the state of these flags are silently ignored.<br>F_SETFL로 O_DSYNC나 O_SYNC 플래그의 상태를 바꾸는 게 불가능하다. 그 플래그들의 상태를 바꾸려고 하면 무시된다.|
+|F_SETFL|F_SETFL로 O_DSYNC나 O_SYNC 플래그의 상태를 바꾸는 게 불가능하다. 그 플래그들의 상태를 바꾸려고 하면 무시된다.|
 |...|......|
 
 <br><br>
