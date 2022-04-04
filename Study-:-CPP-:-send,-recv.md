@@ -6,7 +6,7 @@
 |일자|2022.04.03|
 |작성자|jwoo|
 |제목|webserv 허용함수 - `send`, `recv`|
-|한줄요약|send a message from a socket|
+|한줄요약|send and receive a message from a socket|
 
 ***
 
