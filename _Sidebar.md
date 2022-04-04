@@ -20,7 +20,11 @@
         </summary>
         <ul>
             <li><a href="https://github.com/FT-369/webserv/wiki/220328-%EC%8A%A4%ED%81%AC%EB%9F%BC">220328 스크럼</li>
-            <li><a href="https://github.com/FT-369/webserv/wiki/220329-%EC%8A%A4%ED%81%AC%EB%9F%BC">220328 스크럼</li>
+            <li><a href="https://github.com/FT-369/webserv/wiki/220329-%EC%8A%A4%ED%81%AC%EB%9F%BC">220329 스크럼</li>
+            <li><a href="https://github.com/FT-369/webserv/wiki/220330-%EC%8A%A4%ED%81%AC%EB%9F%BC">220330 스크럼</li>
+            <li><a href="https://github.com/FT-369/webserv/wiki/220331-%EC%8A%A4%ED%81%AC%EB%9F%BC">220331 스크럼</li>
+            <li><a href="https://github.com/FT-369/webserv/wiki/220401-%EC%8A%A4%ED%81%AC%EB%9F%BC">220401 스크럼</li>
+            <li><a href="https://github.com/FT-369/webserv/wiki/220404-%EC%8A%A4%ED%81%AC%EB%9F%BC">220404 스크럼</li>
         </ul>
     </details>
     <details>
