@@ -17,7 +17,13 @@
 
 ◦ [webserv 허용함수 - select | sma](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-select)
 
+◦ [webserv 허용함수 - poll | sma](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-poll)
+
+◦ [webserv 허용함수 - epoll | sma](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-epoll)
+
 ◦ [webserv 허용함수 - socket, bind, listen, accept | jekim](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-socket,-bind,-listen,-accept)
+
+◦ [webserv 허용함수 - connect | jekim](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-connect)
 
 ◦ [webserv 허용함수 - send, recv | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-send,-recv)
 
