@@ -73,14 +73,13 @@ setsockopt()에서 매개변수 `option_value` 는 `option_name` 에 설정할 �
 
 **RETURN VALUES**
 
-Upon successful completion, the value 0 is returned; otherwise the value -1 is returned and the global variable
-errno is set to indicate the error.
+setsockopt() 함수는 성공시에 0을 반환합니다. 그렇지 않으면 -1이 반환되고 전역 변수 errno가 오류를 나타내도록 설정됩니다.
 
 <br>
 
 **BUGS**
 
-Several of the socket options should be handled at lower levels of the system.
+대부분의 소켓 옵션은 시스템의 저수준에서 처리해야 합니다.
 
 <br><br>
 
