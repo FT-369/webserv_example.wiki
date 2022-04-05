@@ -23,10 +23,12 @@
 
 ◦ [webserv 허용함수 - socket, bind, listen, accept | jekim](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-socket,-bind,-listen,-accept)
 
-◦ [webserv 허용함수 - connect | jekim](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-connect)
-
 ◦ [webserv 허용함수 - send, recv | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-send,-recv)
 
+◦ [webserv 허용함수 - connect | jekim](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-connect)
+
 ◦ [webserv 허용함수 - inet_addr | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-inet_addr)
+
+◦ [webserv 허용함수 - setsockopt,getsockname | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-setsockopt,-getsockname)
 
 ◦ [webserv 허용함수 - fcntl | jwoo](https://github.com/FT-369/webserv/wiki/Study-:-CPP-:-fcntl)
