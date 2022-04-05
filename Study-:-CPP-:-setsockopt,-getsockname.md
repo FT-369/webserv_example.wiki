@@ -67,8 +67,6 @@ SO_LINGER_SEC   linger on close if data present with timeout in seconds
 
 setsockopt()에서 매개변수 `option_value` 는 `option_name` 에 설정할 값을 의미하고, `option_len` 은 `option_value` 의 크기입니다. 옵션 값이 제공되거나 반환되지 않으면 `option_value`는 NULL일 수 있습니다.
 
-Most socket-level options utilize an int parameter for option_value.  For setsockopt(), the parameter should be non-zero to enable a boolean option, or zero if the option is to be disabled.  SO_LINGER uses a struct linger parameter, defined in ⟨sys/socket.h⟩, which specifies the desired state of the option and the linger interval (see below). SO_SNDTIMEO and SO_RCVTIMEO use a struct timeval parameter, defined in ⟨sys/time.h⟩.
-
 대부분의 socket-level 옵션은 option_value의 자료형이 int형 이지만, linger 또는 timeval 구조체를 사용할 수 있습니다. setsockopt()의 옵션을 비활성화 하고 싶다면, 0을 넣어주면 됩니다.
 
 <br>
